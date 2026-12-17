@@ -77,32 +77,28 @@ ALL_KEYS = list(NOTE_KEYS) + list(SILENT_KEYS)
 # ---------------------------------------------------------------------------
 # The NVDA commands
 # ---------------------------------------------------------------------------
-# These are the shortcuts that belong to NVDA. Every one of them is bound once,
-# when the add-on loads, so NVDA always lists them and none of them can be lost
-# on the way in or out of the keyboard being on. The switch is the only one that
-# acts; every other script looks at the on/off flag first and returns at once
-# while the keyboard is off, so nothing speaks, opens, plays or changes. The
-# note keys are the only bindings that come and go with the switch, so the
-# letters and numbers stay free for typing while it is off.
+# Only the switch is bound at load (`__gestures`), so while the musical keyboard
+# is off every other shortcut stays free for NVDA and the application. Turning
+# the keyboard on binds the rest of `COMMANDS` and the note keys; turning it
+# off unbinds them again.
 TOGGLE_GESTURE = "kb:NVDA+Shift+L"
 
 #: Every command of the add-on, in one table: the gesture NVDA binds, the script
 #: it calls, the group it belongs to, and one plain line saying what it does.
-#: The spoken help and the readme are both made from this table when the add-on
-#: is built, so a shortcut cannot be written down that is not bound, and a bound
-#: shortcut cannot be left out of the list.
+#: The spoken help is built from this table, so a bound shortcut cannot be
+#: left out of the spoken list.
 COMMANDS = (
     ("kb:NVDA+Shift+L", "toggleMode", "Switch",
      "switch the musical keyboard on and off"),
-    ("kb:NVDA+Shift+Ctrl+I", "instrumentList", "The instrument you are playing",
+    ("kb:NVDA+Shift+Control+I", "instrumentList", "The instrument you are playing",
      "open the instrument list"),
-    ("kb:NVDA+Shift+Ctrl+RightArrow", "nextInstrument",
+    ("kb:NVDA+Shift+Control+RightArrow", "nextInstrument",
      "The instrument you are playing", "choose the next instrument"),
-    ("kb:NVDA+Shift+Ctrl+LeftArrow", "previousInstrument",
+    ("kb:NVDA+Shift+Control+LeftArrow", "previousInstrument",
      "The instrument you are playing", "choose the previous instrument"),
     ("kb:NVDA+Shift+K", "toggleLayer", "A second instrument underneath",
      "switch the second instrument on and off"),
-    ("kb:NVDA+Shift+Ctrl+K", "nextLayerInstrument", "A second instrument underneath",
+    ("kb:NVDA+Shift+Control+K", "nextLayerInstrument", "A second instrument underneath",
      "open the list of second instruments"),
     ("kb:NVDA+Shift+Alt+RightArrow", "layerLouder", "A second instrument underneath",
      "make the second instrument louder"),
@@ -190,12 +186,9 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
     scriptCategory = "Musical Keyboard"
 
-    #: The switch, declared here so NVDA has it before the plugin is set up.
-    #: The other fifteen commands are bound once at load by `_bindCommands`, so
-    #: NVDA always lists them in Input Gestures, and every one of them returns at
-    #: once while the keyboard is off. Only the note keys come and go with the
-    #: switch. TOGGLE_GESTURE is the first row of the table above, so the switch
-    #: is written down in one place only.
+    #: The switch, declared here so NVDA always has it. The remaining commands
+    #: and note keys are bound while the keyboard is on and unbound when it
+    #: turns off, so no other shortcut interferes while the keyboard is off.
     __gestures = {TOGGLE_GESTURE: "toggleMode"}
 
     def __init__(self, *args, **kwargs):
@@ -268,17 +261,14 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
             self._loadSettings()
         except Exception:
             pass
-        # Every command is bound from the moment NVDA starts, so all of them
-        # are in NVDA's Input Gestures list and none of them depends on having
-        # switched the keyboard on first. Each script checks the on/off flag
-        # before it does anything, so none of them answers while it is off.
-        self._bindCommands()
-        # only the switch is bound until the keyboard is turned on
+        # Only the switch is bound until the keyboard is turned on.
         _note("plugin loaded")
 
     def _bindCommands(self):
-        """Bind every command of this add-on. Called when the keyboard goes on."""
+        """Bind every non-toggle command of this add-on. Called when the keyboard goes on."""
         for identifier, scriptName in NVDA_GESTURES.items():
+            if identifier == TOGGLE_GESTURE:
+                continue
             try:
                 self.bindGesture(identifier, scriptName)
             except Exception as error:
@@ -288,13 +278,14 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
                 )
 
     def _unbindCommands(self):
-        """Nothing to do: the commands stay bound for the whole session.
-
-        They are bound once at load, so NVDA always lists them, and every one
-        of them returns at once while the keyboard is off. Only the note keys
-        come and go with the switch.
-        """
-        return
+        """Unbind every non-toggle command when the keyboard goes off."""
+        for identifier in NVDA_GESTURES:
+            if identifier == TOGGLE_GESTURE:
+                continue
+            try:
+                self.removeGestureBinding(identifier)
+            except Exception:
+                pass
 
     def _startPrewarm(self):
         """Read every instrument's recordings while NVDA is idle."""
@@ -524,11 +515,10 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
             return
         self._on = True
         self._readyAnnounced = False
+        self._bindCommands()
         self._bindNoteKeys()
         self._installRawKeys()
         self._applyVolume()
-        # the commands are already bound, from load: binding them again here
-        # would put a second copy of each one in NVDA's list of commands
         name = self._instrumentName()
         ready = self._prepare(self._instrument)
         if self._layerOn and self._layer:
@@ -1847,6 +1837,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
             self._on = False
             self._releaseAll()
             self._removeNoteKeys()
+            self._unbindCommands()
             self._removeRawKeys()
         except Exception:
             pass
