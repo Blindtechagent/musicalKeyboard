@@ -23,11 +23,20 @@ addon_info = {
 	"addon_summary": _("Musical Keyboard"),
 	# Add-on description
 	# Translators: Long description to be shown for this add-on on add-on information from add-ons manager
-	"addon_description": _("""Turn your typing keyboard into a musical keyboard.
-                        Play notes using your computer keys and create melodies directly from your keyboard.
-                        Toggle the musical keyboard on or off with NVDA+Shift+L."""),
+	"addon_description": _("""Plays 35 instruments from the keys of your computer keyboard, through NVDA's own sound output.
+                        Notes ring while their key is held, the octave and the volume move with a key press, and a second instrument can be played underneath the first.
+                        What you play can be recorded, saved under a name, and played again later.
+                        Every instrument is played from recordings of the real instrument."""),
 	# version
-	"addon_version": "1.0",
+	"addon_version": "2.0",
+	# Changelog
+	"addon_changelog": """2.0
+                        The metronome has been removed.
+                        The instrument list, the next instrument and the previous instrument are now on NVDA+Shift+Control+I, NVDA+Shift+Control+Right arrow and NVDA+Shift+Control+Left arrow.
+                        The santoor, the steel pan, the choir and the pad are now in tune with the piano.
+                        The beep sounds for about a third of a second instead of holding until the key is released.
+                        Recordings can be saved under a name and played again later with NVDA+Shift+Alt+R.
+                        The readme and the help read aloud by NVDA+Shift+H have been shortened.""",
 	# Author(s)
 	"addon_author": "pawan kumar <pawanpianoartist@gmail.com>",
 	# URL for the add-on documentation support
@@ -37,9 +46,9 @@ addon_info = {
 	# Documentation file name
 	"addon_docFileName": "readme.html",
 	# Minimum NVDA version supported (e.g. "2018.3.0", minor version is optional)
-	"addon_minimumNVDAVersion": 2019.1,
+	"addon_minimumNVDAVersion": "2023.1",
 	# Last NVDA version supported/tested (e.g. "2018.4.0", ideally more recent than minimum version)
-	"addon_lastTestedNVDAVersion": "2025.1",
+	"addon_lastTestedNVDAVersion": "2026.3",
 	# Add-on update channel (default is None, denoting stable releases,
 	# and for development releases, use "dev".)
 	# Do not change unless you know what you are doing!
@@ -58,7 +67,7 @@ addon_info = {
 # pythonSources = ["addon/globalPlugins/*.py"]
 # For more information on SCons Glob expressions please take a look at:
 # https://scons.org/doc/production/HTML/scons-user/apd.html
-pythonSources = []
+pythonSources = ["addon/globalPlugins/musicalKeyboard/*.py"]
 
 # Files that contain strings for translation. Usually your python sources
 i18nSources = pythonSources + ["buildVars.py"]

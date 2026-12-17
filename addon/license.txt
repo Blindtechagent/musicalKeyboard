@@ -1,0 +1,158 @@
+Where the instrument sounds come from
+=====================================
+
+Every note in this add-on is played from a recording of the real instrument.
+The recordings come from the free sample libraries listed below. Each library
+allows its sounds to be used and passed on inside software; the licence and the
+address of every one is given here.
+
+1. Versilian Community Sample Library, VCSL (CC0 1.0 public domain dedication)
+   piano (Steinway B grand piano, close microphones, three loudness layers)
+   organ (Renaissance organ, 8 foot and 4 foot stops, recorded in a room)
+   church organ (pipe organ, manifold 3 open, loud)
+   harpsichord (English harpsichord, Zuckermann kit, plucked notes)
+   harmonica (Hohner Super 64 chromatic harmonica, held notes)
+   harp (concert harp, recorded by K. Smith in Boston with Rode NT1-A and
+   Audio-Technica Pro 37 microphones)
+   saxophone (tenor saxophone, held notes without vibrato)
+   balafon (African wooden bars with gourd resonators, hard mallets)
+   dan tranh (Vietnamese zither, plucked, hard layer)
+   glockenspiel, vibraphone (hard mallets), kalimba (Kenyan mbira)
+   https://github.com/sgossner/VCSL
+   A library by Versilian Studios LLC, released under Creative Commons Zero:
+   https://creativecommons.org/publicdomain/zero/1.0/
+
+2. VSCO 2 Community Edition (CC0 1.0 public domain dedication)
+   violin (solo violin, bowed with vibrato, loud layer)
+   string ensemble (violin section, viola section and cello section, held
+   notes with vibrato)
+   trumpet (trumpet, held notes with vibrato)
+   flute (held notes, with vibrato)
+   Recorded by Sam Gossner and Simon Dalzell, sample cutting by Elan
+   Hickler / Soundemote.
+   https://github.com/sgossner/VSCO-2-CE
+   http://vis.versilstudios.net/vsco-community.html
+   Released under Creative Commons Zero:
+   https://creativecommons.org/publicdomain/zero/1.0/
+
+3. Sonatina Symphonic Orchestra (Creative Commons Sampling Plus 1.0)
+   cello (solo cello, held notes, looped)
+   A free orchestra library by Mattias Westlund.
+   https://github.com/peastman/sso
+   Licensed under Creative Commons Sampling Plus 1.0:
+   https://creativecommons.org/licenses/sampling+/1.0/
+
+4. jRhodes3c (CC BY 4.0)
+   electric piano (1977 Rhodes Mark I Stage 73, recorded from the harp
+   connector, every fourth white key, looped)
+   https://github.com/sfzinstruments/jlearman.jRhodes3c
+   Samples by Jeffrey Learman, licensed Creative Commons Attribution 4.0:
+   https://creativecommons.org/licenses/by/4.0/
+   Credit: samples from jRhodes3c by Jeffrey Learman.
+
+5. Karoryfer Samples, Shinyguitar (free for any use, commercial or not)
+   acoustic guitar (archtop guitar, played and mapped by D. Smolken)
+   https://github.com/sfzinstruments/karoryfer.shinyguitar
+   https://shop.karoryfer.com/pages/free-samples
+   Offered by Karoryfer Lecolds for any use, commercial or non-commercial.
+
+6. Karoryfer Samples, Black And Green Guitars (CC0 1.0)
+   electric guitar
+   https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+   Two hollow-body electric guitars sampled by Karoryfer Samples and released
+   under Creative Commons Zero.
+
+7. FreePats Distorted Electric Guitar FSBS (CC0 1.0 public domain dedication)
+   distortion guitar
+   https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html
+   Samples of a distorted electric guitar by Fernando Sanchez (FSBS),
+   prepared for the FreePats project.
+
+8. FreePats Button Accordion HN (CC0 1.0 public domain dedication)
+   accordion
+   https://freepats.zenvoid.org/Organ/accordion.html
+   Samples of a Hohner button accordion recorded by Jeff Stauffer in November
+   2023, prepared by michael02022 for the FreePats project.
+
+9. FreePats Clarinet (CC0 1.0 public domain dedication)
+   clarinet
+   https://freepats.zenvoid.org/Reed/clarinet.html
+   Clarinet samples by Tyler Dence (recording engineer) and Kaili Dence
+   (performer), contributed to the FreePats project in August 2017, prepared
+   for the project by Roberto <roberto@zenvoid.org>.
+
+10. FreePats Ukulele (CC0 1.0 public domain dedication)
+   ukulele
+   https://freepats.zenvoid.org/GuitarFamily/ukulele.html
+   Recorded by Mateusz Dabrowski from a Flight Fireball tenor ukulele with a
+   RODE Podcaster microphone in one session, offered to the FreePats project
+   in August 2026.
+
+11. FreePats Synth Pad Choir (CC0 1.0 public domain dedication)
+   synth pad
+   https://freepats.zenvoid.org/Synthesizer/synth-pad.html
+   Samples by the Elf of Happy and Love, made with the ZynAddSubFX software
+   synthesizer and sent to the FreePats project in April 2020.
+
+12. jSteelDrum (public domain dedication, Unlicense)
+   steel pan (C tenor steel drum, hand-made oil drum, C4 to B5)
+   https://github.com/sfzinstruments/jlearman.SteelDrum
+   Released into the public domain: http://unlicense.org/
+
+13. epic-choir, from the VocalSet dataset (CC BY 4.0)
+   choir aah (soprano vowels, 3 to 10 real singers per note)
+   https://github.com/thepok/epic-choir
+   Samples derived from VocalSet (doi 10.5281/zenodo.1442513), licensed
+   Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+   Credit: epic-choir by thepok, from VocalSet.
+
+14. Sitar, recorded by Dr. Narayan Bhagawan Raikar (CC0 1.0)
+   sitar
+   https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
+   (Discord GM / Melodic / 105-Sitar)
+   A sitar sampled note by note in three string groups, published in the
+   Discord SFZ General MIDI bank and dedicated to the public domain in the
+   patch file itself: "License: CC0, Dr. Narayan Bhagawan Raikar".
+
+15. Harmonium samples from tonejs-instruments
+   harmonium
+   https://github.com/nbrosowsky/tonejs-instruments
+   Recordings by Donya Quick made at the Euterpea studio, Yale University,
+   published under Creative Commons Zero (CC0 1.0):
+   https://freesound.org/people/donyaquick/sounds/330410/
+   The tonejs-instruments distribution of those recordings is offered under
+   Creative Commons Attribution 3.0:
+   https://creativecommons.org/licenses/by/3.0/
+   Attribution: Donya Quick (recordings), Nicholaus P. Brosowsky
+   (tonejs-instruments distribution).
+
+16. Fluid R3 GM soundfont (MIT licence)
+   bass guitar, banjo, santoor, choir, marimba, xylophone
+   https://github.com/pianobooster/fluid-soundfont
+   A General MIDI soundfont by Frank Wen, released under the MIT licence:
+   https://opensource.org/licenses/MIT
+
+What was done to the recordings
+-------------------------------
+
+Every recording was cut, measured and levelled when the add-on was built:
+
+* the note it really sounds was measured from the recording itself, by matching
+  its whole harmonic series, so a library that files a sample under a different
+  octave cannot put an instrument an octave out. Where a whole library names its
+  files an octave away from concert pitch, that is corrected once for the whole
+  set rather than file by file. The small remaining difference is corrected as
+  the note is played, so every key is in tune;
+* its loudness was measured over the first 400 ms and brought to the same
+  level as every other instrument, with the peak held back so that chords
+  have room;
+* a held note's loop was placed in the steadiest stretch of the recording, at
+  a length that is a whole number of the vibrato cycles in it, with the two
+  ends at the same point of the vibrato and at the same level, and blended over
+  a few milliseconds. A section or a pad, whose players are not in step, gets a
+  longer loop and a longer blend. That is what stops a held note pulsing or
+  clicking where it joins itself;
+* a struck note was cut where it has decayed, so it rings its own length.
+
+No recording is used in a way its licence does not allow, and none of the
+libraries above ask for anything beyond the credit given here.
