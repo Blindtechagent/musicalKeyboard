@@ -5,9 +5,9 @@ It plays 35 instruments through NVDA's own sound output, so it needs no other pr
 
 ## Switching it on and off
 
-Press **NVDA+Shift+L**. NVDA says "Musical keyboard on" and the name of the instrument. Press it again to switch it off.
+Press **NVDA+Shift+U**. NVDA says "Musical keyboard on" and the name of the instrument. Press it again to switch it off.
 
-While the keyboard is on, the keys play notes and do not type into the window underneath. While it is off, your keyboard types normally, and no shortcut in this document does anything except **NVDA+Shift+L**.
+While the keyboard is on, the keys play notes and do not type into the window underneath. While it is off, your keyboard types normally, and no shortcut in this document does anything except **NVDA+Shift+U**.
 
 ## The keys
 
@@ -25,7 +25,7 @@ These work only while the musical keyboard is on, except the switch.
 
 ### Switch
 
-- NVDA+Shift+L switch the musical keyboard on and off.
+- NVDA+Shift+U switch the musical keyboard on and off.
 
 ### The instrument you are playing
 

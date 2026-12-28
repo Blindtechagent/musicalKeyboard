@@ -28,15 +28,20 @@ addon_info = {
                         What you play can be recorded, saved under a name, and played again later.
                         Every instrument is played from recordings of the real instrument."""),
 	# version
-	"addon_version": "2.0",
+	"addon_version": "2.0.1",
 	# Changelog
-	"addon_changelog": """2.0
-                        The metronome has been removed.
-                        The instrument list, the next instrument and the previous instrument are now on NVDA+Shift+Control+I, NVDA+Shift+Control+Right arrow and NVDA+Shift+Control+Left arrow.
-                        The santoor, the steel pan, the choir and the pad are now in tune with the piano.
-                        The beep sounds for about a third of a second instead of holding until the key is released.
-                        Recordings can be saved under a name and played again later with NVDA+Shift+Alt+R.
-                        The readme and the help read aloud by NVDA+Shift+H have been shortened.""",
+	"addon_changelog": """2.0.1
+The switch is now NVDA+Shift+U. NVDA+Shift+L is one of NVDA's own commands, and the add-on was taking it away from the magnifier.
+The cello is now played from the Karoryfer and bigcat cello library, which is released under CC0, in place of the Sonatina Symphonic Orchestra cello, whose licence does not allow it to be passed on inside this add-on.
+The acoustic guitar entry in license.txt now names the licence the library is actually released under, CC0 1.0.
+
+2.0
+The metronome has been removed.
+The instrument list, the next instrument and the previous instrument are now on NVDA+Shift+Control+I, NVDA+Shift+Control+Right arrow and NVDA+Shift+Control+Left arrow.
+The santoor, the steel pan, the choir and the pad are now in tune with the piano.
+The beep sounds for about a third of a second instead of holding until the key is released.
+Recordings can be saved under a name and played again later with NVDA+Shift+Alt+R.
+The readme and the help read aloud by NVDA+Shift+H have been shortened.""",
 	# Author(s)
 	"addon_author": "pawan kumar <pawanpianoartist@gmail.com>",
 	# URL for the add-on documentation support
