@@ -35,12 +35,13 @@ address of every one is given here.
    Released under Creative Commons Zero:
    https://creativecommons.org/publicdomain/zero/1.0/
 
-3. Sonatina Symphonic Orchestra (Creative Commons Sampling Plus 1.0)
-   cello (solo cello, held notes, looped)
-   A free orchestra library by Mattias Westlund.
-   https://github.com/peastman/sso
-   Licensed under Creative Commons Sampling Plus 1.0:
-   https://creativecommons.org/licenses/sampling+/1.0/
+3. Karoryfer x bigcat cello (CC0 1.0 public domain dedication)
+   cello (solo cello, bowed, held notes, looped)
+   Samples of a cello performed by Kamila Borowiak, made by Karoryfer
+   Samples and bigcat instruments.
+   https://github.com/sfzinstruments/karoryfer-bigcat.cello
+   Released under Creative Commons Zero:
+   https://creativecommons.org/publicdomain/zero/1.0/
 
 4. jRhodes3c (CC BY 4.0)
    electric piano (1977 Rhodes Mark I Stage 73, recorded from the harp
@@ -50,11 +51,12 @@ address of every one is given here.
    https://creativecommons.org/licenses/by/4.0/
    Credit: samples from jRhodes3c by Jeffrey Learman.
 
-5. Karoryfer Samples, Shinyguitar (free for any use, commercial or not)
+5. Karoryfer Samples, Shinyguitar (CC0 1.0 public domain dedication)
    acoustic guitar (archtop guitar, played and mapped by D. Smolken)
    https://github.com/sfzinstruments/karoryfer.shinyguitar
    https://shop.karoryfer.com/pages/free-samples
-   Offered by Karoryfer Lecolds for any use, commercial or non-commercial.
+   Released by Karoryfer Lecolds under Creative Commons Zero:
+   https://creativecommons.org/publicdomain/zero/1.0/
 
 6. Karoryfer Samples, Black And Green Guitars (CC0 1.0)
    electric guitar
