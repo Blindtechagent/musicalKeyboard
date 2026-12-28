@@ -81,14 +81,14 @@ ALL_KEYS = list(NOTE_KEYS) + list(SILENT_KEYS)
 # is off every other shortcut stays free for NVDA and the application. Turning
 # the keyboard on binds the rest of `COMMANDS` and the note keys; turning it
 # off unbinds them again.
-TOGGLE_GESTURE = "kb:NVDA+Shift+L"
+TOGGLE_GESTURE = "kb:NVDA+Shift+U"
 
 #: Every command of the add-on, in one table: the gesture NVDA binds, the script
 #: it calls, the group it belongs to, and one plain line saying what it does.
 #: The spoken help is built from this table, so a bound shortcut cannot be
 #: left out of the spoken list.
 COMMANDS = (
-    ("kb:NVDA+Shift+L", "toggleMode", "Switch",
+    ("kb:NVDA+Shift+U", "toggleMode", "Switch",
      "switch the musical keyboard on and off"),
     ("kb:NVDA+Shift+Control+I", "instrumentList", "The instrument you are playing",
      "open the instrument list"),
